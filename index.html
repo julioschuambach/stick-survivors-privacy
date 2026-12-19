@@ -17,7 +17,8 @@
   h3 { margin-top: 24px; font-size: 17px; border-left: 4px solid var(--red); padding-left: 10px; }
   a { color: var(--red); }
   .muted { color: var(--muted); font-size: 14px; }
-  nav a { margin-right: 16px; }
+  .langs { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 20px; }
+  .langs .sub { font-size: 14px; color: var(--muted); }
   section { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 24px 24px; margin-top: 28px; }
   ul, ol { padding-left: 22px; }
 </style>
@@ -26,8 +27,21 @@
 <main>
 <header>
   <h1>STICK <span>SURVIVORS</span></h1>
-  <div class="muted">Privacy Policy · Política de Privacidade — Effective / Vigente: 5 Dec 2026</div>
-  <nav><a href="#en">English</a><a href="#pt">Português</a><a href="#delete">Delete your data</a><a href="#excluir">Excluir dados</a></nav>
+  <div class="muted">Privacy Policy — Effective: 5 Dec 2026 · Updated: 18 Dec 2026 (new translations)</div>
+  <nav aria-label="Languages">
+  <ul class="langs">
+    <li><a href="#en" lang="en">English</a> · <a class="sub" href="#delete" lang="en">Delete your data</a></li>
+    <li><a href="#pt" lang="pt">Português</a> · <a class="sub" href="#excluir" lang="pt">Excluir seus dados</a></li>
+    <li><a href="#es" lang="es">Español</a> · <a class="sub" href="#delete-es" lang="es">Eliminar tus datos</a></li>
+    <li><a href="#zh" lang="zh">简体中文</a> · <a class="sub" href="#delete-zh" lang="zh">删除你的数据</a></li>
+    <li><a href="#ja" lang="ja">日本語</a> · <a class="sub" href="#delete-ja" lang="ja">データの削除</a></li>
+    <li><a href="#ru" lang="ru">Русский</a> · <a class="sub" href="#delete-ru" lang="ru">Удаление твоих данных</a></li>
+    <li><a href="#de" lang="de">Deutsch</a> · <a class="sub" href="#delete-de" lang="de">Deine Daten löschen</a></li>
+    <li><a href="#it" lang="it">Italiano</a> · <a class="sub" href="#delete-it" lang="it">Cancella i tuoi dati</a></li>
+    <li><a href="#fr" lang="fr">Français</a> · <a class="sub" href="#delete-fr" lang="fr">Supprimer tes données</a></li>
+    <li><a href="#ko" lang="ko">한국어</a> · <a class="sub" href="#delete-ko" lang="ko">데이터 삭제</a></li>
+  </ul>
+  </nav>
 </header>
 
 <section id="en" lang="en">
@@ -168,6 +182,523 @@ de anúncios e pelo Google são mantidos conforme as políticas deles.</p>
 <p>Podemos atualizar esta política. A nova versão será publicada nesta página com uma nova data de vigência.</p>
 
 <h3>9. Contato</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="es" lang="es">
+<h2>Política de Privacidad (Español)</h2>
+<p>Esta política explica cómo el juego para Android <strong>Stick Survivors</strong> (el "Juego"), publicado por
+<strong>julioschuambach</strong> ("nosotros"), trata la información. Al jugar, aceptas esta política.</p>
+
+<h3>1. Información que guarda el propio Juego</h3>
+<p>El Juego no requiere cuenta y no nos envía tus datos personales. Tu progreso (oro, héroes, armas, mejoras, récords de
+los mapas), tus registros de compra (IDs de transacción de los paquetes de oro, guardados para no acreditar dos veces la
+misma compra) y tus ajustes (idioma, volumen, preferencias de anuncios) se guardan <strong>solo en tu dispositivo</strong>.
+No tenemos ningún servidor que reciba estos datos.</p>
+
+<h3>2. Publicidad</h3>
+<p>El Juego es gratuito y muestra anuncios de video con recompensa <strong>opcionales</strong>, solo cuando eliges verlos (por
+ejemplo, para revivir, duplicar el oro de una partida u obtener un arma). Los anuncios son proporcionados por terceros:
+<strong>Unity LevelPlay</strong> (mediación de anuncios) y <strong>Unity Ads</strong>, operados por Unity Technologies y sus
+afiliadas, y posiblemente otras redes publicitarias conectadas a través de LevelPlay. Estos proveedores pueden recopilar
+automáticamente información de tu dispositivo, como:</p>
+<ul>
+  <li>el identificador de publicidad (ID de publicidad de Android) y otros identificadores del dispositivo;</li>
+  <li>información del dispositivo y de la app (modelo, sistema operativo, idioma, versión de la app);</li>
+  <li>la dirección IP y la ubicación aproximada derivada de ella;</li>
+  <li>información sobre los anuncios que ves y con los que interactúas.</li>
+</ul>
+<p>Esta información se usa para mostrar y medir anuncios, limitar la frecuencia con que ves el mismo anuncio, prevenir
+fraudes y, <strong>solo si das tu consentimiento</strong>, mostrar anuncios personalizados. Su tratamiento se rige por las
+políticas de los propios proveedores, incluidas la
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Política de Privacidad de Unity para Jugadores y Usuarios de Apps</a>
+y la <a href="https://unity.com/legal/privacy-policy">Política de Privacidad de Unity</a>.</p>
+
+<h3>3. Compras en la app</h3>
+<p>Puedes comprar paquetes de oro con dinero real. Las compras se procesan íntegramente en <strong>Google Play</strong>: nunca
+vemos ni guardamos tus datos de pago. Google comparte con el Juego solo lo necesario para entregar la compra (el producto y
+un recibo de la transacción, que el Juego verifica en tu dispositivo). El tratamiento de tus datos por parte de Google se
+describe en la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. Los reembolsos se rigen por
+las políticas de Google Play.</p>
+
+<h3>4. Tus opciones y consentimiento</h3>
+<ul>
+  <li>Al abrirse por primera vez, el Juego te pregunta si permites anuncios personalizados. Los anuncios solo se inicializan después de tu respuesta. Si no aceptas, aún pueden mostrarse anuncios cuando elijas verlos, pero no serán personalizados.</li>
+  <li>Puedes cambiar esta elección en cualquier momento en el Juego: <em>Ajustes &gt; Anuncios personalizados</em>.</li>
+  <li>También puedes restablecer o eliminar tu ID de publicidad, o desactivar la personalización de anuncios, en los ajustes de tu dispositivo (Android: <em>Ajustes &gt; Privacidad &gt; Anuncios</em>).</li>
+</ul>
+
+<h3>5. Niños</h3>
+<p>El Juego no está dirigido a menores de 13 años (o de la edad mínima de tu país) y no recopilamos a sabiendas información
+personal de ellos. Si crees que un niño ha proporcionado información, contáctanos y ayudaremos a eliminarla.</p>
+
+<h3>6. Tus derechos</h3>
+<p>Según dónde vivas (por ejemplo, en virtud del RGPD o de la LGPD de Brasil), puedes tener derecho a acceder a tus datos
+personales, corregirlos, eliminarlos u oponerte a su tratamiento. Como no almacenamos tus datos personales, la mayoría de las
+solicitudes pueden atenderlas los proveedores mencionados (Unity, Google) o resolverse restableciendo tu ID de publicidad; con
+gusto te ayudaremos con cualquier solicitud en el contacto que aparece abajo.</p>
+
+<h3 id="delete-es">Eliminar tus datos</h3>
+<ol>
+  <li>Datos del Juego (progreso, ajustes): abre <em>Ajustes &gt; Borrar todo</em> en Stick Survivors, o desinstala la app (o borra su almacenamiento en los ajustes de Android). Se borran de inmediato; no guardamos ninguna copia. El oro comprado con dinero real también se borra y no se puede restaurar.</li>
+  <li>Datos de publicidad: restablece o elimina tu ID de publicidad en los ajustes del dispositivo y desactiva <em>Anuncios personalizados</em> en los ajustes del Juego.</li>
+  <li>Para pedir a Unity (LevelPlay / Unity Ads) que elimine los datos vinculados a tu dispositivo, escribe a <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a> con el asunto "Stick Survivors eliminación de datos"; reenviamos la solicitud y respondemos en un plazo de 30 días. También puedes contactar a Unity directamente a través de su política de privacidad.</li>
+  <li>El historial de compras que conserva Google se administra en tu cuenta de Google (<a href="https://myaccount.google.com/">myaccount.google.com</a>).</li>
+</ol>
+
+<h3>7. Seguridad y conservación</h3>
+<p>Los datos del Juego permanecen en tu dispositivo hasta que los borres o desinstales el Juego. Los datos recopilados por los
+proveedores de anuncios y por Google se conservan según sus propias políticas.</p>
+
+<h3>8. Cambios</h3>
+<p>Podemos actualizar esta política. La nueva versión se publicará en esta página con una nueva fecha de entrada en vigor.</p>
+
+<h3>9. Contacto</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="zh" lang="zh">
+<h2>隐私政策（简体中文）</h2>
+<p>本政策说明由 <strong>julioschuambach</strong>（“我们”）发布的 Android 游戏 <strong>Stick Survivors</strong>（“本游戏”）如何处理信息。游玩本游戏即表示你同意本政策。</p>
+
+<h3>1. 本游戏自身保存的信息</h3>
+<p>本游戏无需账号，也不会向我们发送你的个人信息。你的进度（金币、英雄、武器、强化、地图纪录）、购买记录（金币礼包的交易编号，保留它是为了防止同一购买被重复发放）和设置（语言、音量、广告选择）<strong>只保存在你的设备上</strong>。我们没有接收这些数据的服务器。</p>
+
+<h3>2. 广告</h3>
+<p>本游戏免费，并提供<strong>可选的</strong>激励视频广告，只在你主动选择观看时播放（例如用于复活、使一局的金币翻倍或获得武器）。广告由第三方提供：由 Unity Technologies 及其关联公司运营的 <strong>Unity LevelPlay</strong>（广告聚合）和 <strong>Unity Ads</strong>，以及可能通过 LevelPlay 接入的其他广告网络。这些提供商可能会自动从你的设备收集信息，例如：</p>
+<ul>
+  <li>广告标识符（Android 广告 ID）和其他设备标识符；</li>
+  <li>设备和应用信息（型号、操作系统、语言、应用版本）；</li>
+  <li>IP 地址以及由此推断的大致位置；</li>
+  <li>你看到并与之互动的广告的相关信息。</li>
+</ul>
+<p>这些信息用于投放和衡量广告、限制你看到同一广告的频率、防止欺诈，并且<strong>仅在你同意时</strong>用于展示个性化广告。提供商对信息的处理受其自身政策约束，包括<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">《Unity 游戏玩家和应用用户隐私政策》</a>和<a href="https://unity.com/legal/privacy-policy">《Unity 隐私政策》</a>。</p>
+
+<h3>3. 应用内购买</h3>
+<p>你可以使用真实货币购买金币礼包。购买完全由 <strong>Google Play</strong> 处理：我们从不查看或保存你的支付信息。Google 仅与本游戏共享交付购买内容所需的信息（所购商品和交易收据，本游戏会在你的设备上验证该收据）。Google 对你数据的处理方式详见<a href="https://policies.google.com/privacy">《Google 隐私权政策》</a>。退款按照 Google Play 的政策办理。</p>
+
+<h3>4. 你的选择与同意</h3>
+<ul>
+  <li>首次启动时，本游戏会询问你是否允许个性化广告。只有在你回答之后，广告才会初始化。如果你拒绝，在你选择观看时仍可能播放广告，但不会是个性化广告。</li>
+  <li>你可以随时在本游戏中更改此选择：<em>设置 &gt; 个性化广告</em>。</li>
+  <li>你还可以在设备设置中重置或删除广告 ID，或停用广告个性化（Android：<em>设置 &gt; 隐私 &gt; 广告</em>）。</li>
+</ul>
+
+<h3>5. 儿童</h3>
+<p>本游戏不面向 13 岁以下（或未达到你所在国家/地区最低年龄）的儿童，我们不会故意收集他们的个人信息。如果你认为有儿童提供了信息，请与我们联系，我们会协助将其删除。</p>
+
+<h3>6. 你的权利</h3>
+<p>根据你的居住地（例如适用 GDPR 或巴西 LGPD 的地区），你可能有权访问、更正、删除你的个人数据，或反对对其进行处理。由于我们不保存你的个人数据，大多数请求可由上述提供商（Unity、Google）处理，或通过重置广告 ID 解决；如有任何请求，欢迎通过下方联系方式联系我们，我们很乐意提供帮助。</p>
+
+<h3 id="delete-zh">删除你的数据</h3>
+<ol>
+  <li>游戏数据（进度、设置）：在 Stick Survivors 中打开<em>设置 &gt; 全部清除</em>，或卸载应用（或在 Android 设置中清除其存储空间）。数据会立即清除，我们不保留副本。使用真实货币购买的金币也会一并清除，且无法恢复。</li>
+  <li>广告数据：在设备设置中重置或删除广告 ID，并在本游戏的设置中关闭<em>个性化广告</em>。</li>
+  <li>如需让 Unity（LevelPlay / Unity Ads）删除与你设备相关的数据，请发送邮件至 <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a>，主题注明“Stick Survivors 数据删除”；我们会转交该请求，并在 30 天内回复。你也可以通过 Unity 的隐私政策直接联系 Unity。</li>
+  <li>Google 保留的购买记录可在你的 Google 账号中管理（<a href="https://myaccount.google.com/">myaccount.google.com</a>）。</li>
+</ol>
+
+<h3>7. 安全与保留</h3>
+<p>游戏数据会一直保留在你的设备上，直到你将其清除或卸载本游戏。广告提供商和 Google 收集的数据按照其各自的政策保留。</p>
+
+<h3>8. 变更</h3>
+<p>我们可能会更新本政策。新版本将在本页面发布，并注明新的生效日期。</p>
+
+<h3>9. 联系方式</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="ja" lang="ja">
+<h2>プライバシーポリシー（日本語）</h2>
+<p>本ポリシーは、<strong>julioschuambach</strong>（以下「私たち」）が公開する Android ゲーム <strong>Stick Survivors</strong>（以下「本ゲーム」）における情報の取り扱いについて説明するものです。本ゲームをプレイすることで、本ポリシーに同意したものとみなされます。</p>
+
+<h3>1. 本ゲーム自体が保存する情報</h3>
+<p>本ゲームはアカウント不要で、あなたの個人情報を私たちに送信しません。進行状況（ゴールド、英雄、武器、強化、マップの記録）、購入記録（同じ購入を二重に付与しないために保存する、ゴールドパックの取引ID）、設定（言語、音量、広告に関する選択）は、<strong>お使いの端末にのみ</strong>保存されます。これらのデータを受け取るサーバーはありません。</p>
+
+<h3>2. 広告</h3>
+<p>本ゲームは無料で、<strong>任意の</strong>リワード動画広告を、あなたが視聴を選んだときにのみ表示します（復活する、1回の戦いで得たゴールドを2倍にする、武器を入手するなど）。広告は第三者が提供します。提供元は、Unity Technologies とその関連会社が運営する <strong>Unity LevelPlay</strong>（広告メディエーション）と <strong>Unity Ads</strong> であり、LevelPlay を通じて接続されるその他の広告ネットワークが加わる場合もあります。これらの提供元は、次のような情報を端末から自動的に収集することがあります。</p>
+<ul>
+  <li>広告識別子（Android の広告ID）およびその他の端末識別子</li>
+  <li>端末とアプリの情報（機種、OS、言語、アプリのバージョン）</li>
+  <li>IPアドレスと、そこから推定されるおおよその位置</li>
+  <li>表示された広告や操作した広告に関する情報</li>
+</ul>
+<p>これらの情報は、広告の配信と測定、同じ広告の表示回数の制限、不正防止、そして<strong>あなたが同意した場合に限り</strong>パーソナライズ広告の表示に使用されます。提供元による情報の取り扱いには、<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity ゲームプレイヤーおよびアプリユーザー向けプライバシーポリシー</a>や <a href="https://unity.com/legal/privacy-policy">Unity プライバシーポリシー</a>など、各社のポリシーが適用されます。</p>
+
+<h3>3. アプリ内購入</h3>
+<p>ゴールドパックは実際のお金で購入できます。購入の処理はすべて <strong>Google Play</strong> が行い、支払い情報を私たちが見たり保存したりすることはありません。Google が本ゲームと共有するのは、購入内容の提供に必要な情報（商品と、本ゲームが端末上で確認する取引レシート）のみです。Google によるデータの取り扱いについては、<a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>をご覧ください。返金は Google Play のポリシーに従います。</p>
+
+<h3>4. あなたの選択と同意</h3>
+<ul>
+  <li>初回起動時に、パーソナライズ広告を許可するかどうかを確認します。広告は、あなたが回答した後にのみ初期化されます。許可しない場合も、視聴を選んだときには広告が表示されることがありますが、パーソナライズはされません。</li>
+  <li>この選択は、本ゲームの<em>設定 &gt; パーソナライズ広告</em>でいつでも変更できます。</li>
+  <li>また、端末の設定で広告IDのリセットや削除、広告のパーソナライズの無効化ができます（Android：<em>設定 &gt; プライバシー &gt; 広告</em>）。</li>
+</ul>
+
+<h3>5. 子ども</h3>
+<p>本ゲームは13歳未満（またはお住まいの国で定められた最低年齢未満）の子どもを対象としておらず、その個人情報を意図的に収集することはありません。子どもが情報を提供したと思われる場合は、私たちにご連絡ください。削除をお手伝いします。</p>
+
+<h3>6. あなたの権利</h3>
+<p>お住まいの地域（GDPR やブラジルの LGPD が適用される場合など）により、個人データの閲覧、訂正、削除を求める権利や、その処理に異議を申し立てる権利が認められることがあります。私たちは個人データを保存していないため、ほとんどのご要望は上記の提供元（Unity、Google）による対応、または広告IDのリセットで解決できます。どのようなご要望も、下記の連絡先までお寄せいただければ喜んでお手伝いします。</p>
+
+<h3 id="delete-ja">データの削除</h3>
+<ol>
+  <li>ゲームのデータ（進行状況、設定）：Stick Survivors で<em>設定 &gt; すべて消去</em>を開くか、アプリをアンインストールしてください（または Android の設定でアプリのストレージを消去してください）。データは直ちに消去され、私たちの手元にコピーは残りません。実際のお金で購入したゴールドも消去され、復元できません。</li>
+  <li>広告のデータ：端末の設定で広告IDをリセットまたは削除し、本ゲームの設定で<em>パーソナライズ広告</em>をオフにしてください。</li>
+  <li>端末に関連するデータの削除を Unity（LevelPlay / Unity Ads）に依頼するには、件名を「Stick Survivors データ削除」として <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a> までメールをお送りください。ご依頼を転送し、30日以内に返信します。Unity のプライバシーポリシーを通じて、Unity に直接連絡することもできます。</li>
+  <li>Google が保持する購入履歴は、あなたの Google アカウント（<a href="https://myaccount.google.com/">myaccount.google.com</a>）で管理できます。</li>
+</ol>
+
+<h3>7. セキュリティと保存期間</h3>
+<p>ゲームのデータは、あなたが消去するか本ゲームをアンインストールするまで端末に残ります。広告の提供元と Google が収集したデータは、それぞれのポリシーに従って保持されます。</p>
+
+<h3>8. 変更</h3>
+<p>本ポリシーは更新されることがあります。新しいバージョンは、新しい発効日とともにこのページで公開します。</p>
+
+<h3>9. 連絡先</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="ru" lang="ru">
+<h2>Политика конфиденциальности (Русский)</h2>
+<p>Эта политика объясняет, как Android-игра <strong>Stick Survivors</strong> («Игра»), изданная
+<strong>julioschuambach</strong> («мы», «нас»), обращается с информацией. Играя в Игру, ты соглашаешься с этой политикой.</p>
+
+<h3>1. Информация, которую хранит сама Игра</h3>
+<p>Игра не требует аккаунта и не отправляет нам твою личную информацию. Твой прогресс
+(золото, герои, оружие, улучшения, рекорды на картах), записи о покупках (ID транзакций наборов золота, которые хранятся,
+чтобы не начислить одну и ту же покупку дважды) и настройки (язык, громкость, выбор по рекламе) хранятся
+<strong>только на твоём устройстве</strong>. У нас нет сервера, который получал бы эти данные.</p>
+
+<h3>2. Реклама</h3>
+<p>Игра бесплатна и показывает <strong>необязательную</strong> видеорекламу с наградой, только когда ты сам решаешь её посмотреть (например,
+чтобы воскреснуть, удвоить золото за забег или получить оружие). Рекламу предоставляют третьи стороны: <strong>Unity LevelPlay</strong>
+(рекламная медиация) и <strong>Unity Ads</strong>, которыми управляют Unity Technologies и её аффилированные лица, а также, возможно, другие
+рекламные сети, подключённые через LevelPlay. Эти поставщики могут автоматически собирать информацию с твоего устройства, например:</p>
+<ul>
+  <li>рекламный идентификатор (Android Advertising ID) и другие идентификаторы устройства;</li>
+  <li>сведения об устройстве и приложении (модель, операционная система, язык, версия приложения);</li>
+  <li>IP-адрес и определённое по нему примерное местоположение;</li>
+  <li>сведения о рекламе, которую ты видишь и с которой взаимодействуешь.</li>
+</ul>
+<p>Эта информация используется, чтобы показывать рекламу и измерять её эффективность, ограничивать частоту показа одного и того же объявления, предотвращать мошенничество и,
+<strong>только с твоего согласия</strong>, показывать персонализированную рекламу. Обработка данных этими поставщиками регулируется их собственными политиками, включая
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Политику конфиденциальности Unity для игроков и пользователей приложений</a>
+и <a href="https://unity.com/legal/privacy-policy">Политику конфиденциальности Unity</a>.</p>
+
+<h3>3. Покупки в приложении</h3>
+<p>Наборы золота можно купить за реальные деньги. Покупки полностью обрабатывает <strong>Google Play</strong>: мы никогда не видим и не
+храним твои платёжные данные. Google передаёт Игре только то, что необходимо для выдачи покупки (товар и
+квитанцию о транзакции, которую Игра проверяет на твоём устройстве). Как Google обращается с твоими данными, описано в
+<a href="https://policies.google.com/privacy">Политике конфиденциальности Google</a>. Возврат средств осуществляется по правилам Google Play.</p>
+
+<h3>4. Твой выбор и согласие</h3>
+<ul>
+  <li>При первом запуске Игра спрашивает, разрешаешь ли ты персонализированную рекламу. Реклама инициализируется только после твоего ответа. Если ты откажешься, реклама всё равно может показываться, когда ты решаешь её посмотреть, но она не будет персонализированной.</li>
+  <li>Этот выбор можно изменить в Игре в любой момент: <em>Настройки &gt; Персональная реклама</em>.</li>
+  <li>Также можно сбросить или удалить рекламный идентификатор либо отказаться от персонализации рекламы в настройках устройства (Android: <em>Настройки &gt; Конфиденциальность &gt; Реклама</em>).</li>
+</ul>
+
+<h3>5. Дети</h3>
+<p>Игра не предназначена для детей младше 13 лет (или младше минимального возраста, установленного в твоей стране), и мы сознательно не собираем
+их личную информацию. Если ты считаешь, что ребёнок предоставил информацию, свяжись с нами, и мы поможем её удалить.</p>
+
+<h3>6. Твои права</h3>
+<p>В зависимости от того, где ты живёшь (например, если действует GDPR или бразильский закон LGPD), у тебя может быть право получить доступ к своим персональным данным, исправить
+или удалить их либо возразить против их обработки. Поскольку мы не храним твои персональные данные, большинство запросов могут
+выполнить указанные выше поставщики (Unity, Google), либо достаточно сбросить рекламный идентификатор; мы с радостью поможем с любым запросом
+по контакту ниже.</p>
+
+<h3 id="delete-ru">Удаление твоих данных</h3>
+<ol>
+  <li>Данные Игры (прогресс, настройки): открой <em>Настройки &gt; Стереть всё</em> в Stick Survivors или удали приложение (либо очисти его хранилище в настройках Android). Данные стираются сразу; копий мы не храним. Золото, купленное за реальные деньги, тоже стирается, и восстановить его нельзя.</li>
+  <li>Рекламные данные: сбрось или удали рекламный идентификатор в настройках устройства и отключи параметр <em>Персональная реклама</em> в настройках Игры.</li>
+  <li>Чтобы попросить Unity (LevelPlay / Unity Ads) удалить данные, связанные с твоим устройством, напиши на <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a> с темой "Stick Survivors data deletion"; мы передадим запрос и ответим в течение 30 дней. Можно также обратиться в Unity напрямую через её политику конфиденциальности.</li>
+  <li>Историей покупок, которую хранит Google, можно управлять в своём аккаунте Google (<a href="https://myaccount.google.com/">myaccount.google.com</a>).</li>
+</ol>
+
+<h3>7. Безопасность и срок хранения</h3>
+<p>Данные Игры остаются на твоём устройстве, пока ты их не сотрёшь или не удалишь Игру. Данные, собранные поставщиками рекламы и Google,
+хранятся в соответствии с их политиками.</p>
+
+<h3>8. Изменения</h3>
+<p>Мы можем обновлять эту политику. Новая версия будет опубликована на этой странице с новой датой вступления в силу.</p>
+
+<h3>9. Контакты</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="de" lang="de">
+<h2>Datenschutzerklärung (Deutsch)</h2>
+<p>Diese Erklärung beschreibt, wie das Android-Spiel <strong>Stick Survivors</strong> (das „Spiel“), veröffentlicht von
+<strong>julioschuambach</strong> („wir“, „uns“), mit Informationen umgeht. Indem du das Spiel spielst, stimmst du dieser Erklärung zu.</p>
+
+<h3>1. Informationen, die das Spiel selbst speichert</h3>
+<p>Das Spiel erfordert kein Konto und sendet uns keine personenbezogenen Daten von dir. Dein Fortschritt
+(Gold, Helden, Waffen, Upgrades, Kartenrekorde), deine Kaufbelege (Transaktions-IDs von Goldpaketen, damit derselbe
+Kauf nicht zweimal gutgeschrieben wird) und deine Einstellungen (Sprache, Lautstärke, Werbeauswahl) werden
+<strong>nur auf deinem Gerät</strong> gespeichert. Wir haben keinen Server, der diese Daten empfängt.</p>
+
+<h3>2. Werbung</h3>
+<p>Das Spiel ist kostenlos und zeigt <strong>optionale</strong> Werbevideos mit Belohnung, nur wenn du dich dafür entscheidest, eines anzusehen (zum Beispiel,
+um wiederbelebt zu werden, das Gold einer Runde zu verdoppeln oder eine Waffe zu erhalten). Die Werbung wird von Dritten bereitgestellt: <strong>Unity LevelPlay</strong>
+(Werbevermittlung) und <strong>Unity Ads</strong>, betrieben von Unity Technologies und verbundenen Unternehmen, sowie möglicherweise weiteren
+über LevelPlay verbundenen Werbenetzwerken. Diese Anbieter können automatisch Informationen von deinem Gerät erfassen, zum Beispiel:</p>
+<ul>
+  <li>die Werbe-ID (Android-Werbe-ID) und andere Gerätekennungen;</li>
+  <li>Geräte- und App-Informationen (Modell, Betriebssystem, Sprache, App-Version);</li>
+  <li>die IP-Adresse und den daraus abgeleiteten ungefähren Standort;</li>
+  <li>Informationen über die Werbung, die du siehst und mit der du interagierst.</li>
+</ul>
+<p>Diese Informationen werden genutzt, um Werbung auszuliefern und zu messen, zu begrenzen, wie oft du dieselbe Werbung siehst, Betrug zu verhindern und,
+<strong>nur wenn du einwilligst</strong>, personalisierte Werbung zu zeigen. Für die Verarbeitung gelten die eigenen Richtlinien der Anbieter, darunter die
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity-Datenschutzerklärung für Spieler und App-Nutzer</a>
+und die <a href="https://unity.com/legal/privacy-policy">Unity-Datenschutzerklärung</a>.</p>
+
+<h3>3. In-App-Käufe</h3>
+<p>Du kannst Goldpakete mit echtem Geld kaufen. Käufe werden vollständig über <strong>Google Play</strong> abgewickelt: Wir sehen und
+speichern deine Zahlungsdaten nie. Google teilt dem Spiel nur mit, was zur Bereitstellung des Kaufs nötig ist (das Produkt und einen
+Transaktionsbeleg, den das Spiel auf deinem Gerät prüft). Wie Google mit deinen Daten umgeht, steht in der
+<a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>. Für Erstattungen gelten die Richtlinien von Google Play.</p>
+
+<h3>4. Deine Auswahl und Einwilligung</h3>
+<ul>
+  <li>Beim ersten Start fragt das Spiel, ob du personalisierte Werbung erlaubst. Werbung wird erst nach deiner Antwort initialisiert. Wenn du ablehnst, kann weiterhin Werbung gezeigt werden, wenn du sie ansehen willst, sie wird aber nicht personalisiert.</li>
+  <li>Du kannst diese Auswahl jederzeit im Spiel ändern: <em>Optionen &gt; Personalisierte Werbung</em>.</li>
+  <li>Du kannst außerdem in den Einstellungen deines Geräts deine Werbe-ID zurücksetzen oder löschen oder personalisierte Werbung deaktivieren (Android: <em>Einstellungen &gt; Datenschutz &gt; Werbung</em>).</li>
+</ul>
+
+<h3>5. Kinder</h3>
+<p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren (oder unter dem Mindestalter in deinem Land), und wir erfassen nicht wissentlich
+personenbezogene Daten von ihnen. Wenn du glaubst, dass ein Kind Informationen übermittelt hat, kontaktiere uns, und wir helfen, sie zu entfernen.</p>
+
+<h3>6. Deine Rechte</h3>
+<p>Je nachdem, wo du lebst (zum Beispiel nach der DSGVO oder dem brasilianischen LGPD), hast du möglicherweise das Recht, deine personenbezogenen Daten einzusehen, zu berichtigen,
+zu löschen oder ihrer Verarbeitung zu widersprechen. Da wir deine personenbezogenen Daten nicht speichern, können die meisten Anfragen
+von den oben genannten Anbietern (Unity, Google) oder durch Zurücksetzen deiner Werbe-ID erledigt werden; bei jeder Anfrage helfen wir gern
+unter dem unten genannten Kontakt.</p>
+
+<h3 id="delete-de">Deine Daten löschen</h3>
+<ol>
+  <li>Spieldaten (Fortschritt, Einstellungen): Öffne <em>Optionen &gt; Alles löschen</em> in Stick Survivors oder deinstalliere die App (oder lösche ihren Speicher in den Android-Einstellungen). Die Daten werden sofort gelöscht; wir behalten keine Kopie. Mit echtem Geld gekauftes Gold wird ebenfalls gelöscht und kann nicht wiederhergestellt werden.</li>
+  <li>Werbedaten: Setze deine Werbe-ID in den Geräteeinstellungen zurück oder lösche sie und schalte <em>Personalisierte Werbung</em> in den Optionen des Spiels aus.</li>
+  <li>Um Unity (LevelPlay / Unity Ads) um die Löschung von Daten zu bitten, die mit deinem Gerät verknüpft sind, schreib eine E-Mail an <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a> mit dem Betreff „Stick Survivors data deletion“; wir leiten die Anfrage weiter und antworten innerhalb von 30 Tagen. Du kannst Unity auch direkt über deren Datenschutzerklärung kontaktieren.</li>
+  <li>Den von Google gespeicherten Kaufverlauf verwaltest du in deinem Google-Konto (<a href="https://myaccount.google.com/">myaccount.google.com</a>).</li>
+</ol>
+
+<h3>7. Sicherheit und Speicherdauer</h3>
+<p>Spieldaten bleiben auf deinem Gerät, bis du sie löschst oder das Spiel deinstallierst. Von Werbeanbietern und von Google erfasste Daten
+werden gemäß deren Richtlinien aufbewahrt.</p>
+
+<h3>8. Änderungen</h3>
+<p>Wir können diese Erklärung aktualisieren. Die neue Fassung wird auf dieser Seite mit einem neuen Gültigkeitsdatum veröffentlicht.</p>
+
+<h3>9. Kontakt</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="it" lang="it">
+<h2>Informativa sulla privacy (Italiano)</h2>
+<p>Questa informativa spiega come il gioco per Android <strong>Stick Survivors</strong> (il "Gioco"), pubblicato da
+<strong>julioschuambach</strong> ("noi"), gestisce le informazioni. Giocando al Gioco accetti questa informativa.</p>
+
+<h3>1. Informazioni salvate dal Gioco stesso</h3>
+<p>Il Gioco non richiede un account e non ci invia i tuoi dati personali. I tuoi progressi
+(oro, eroi, armi, potenziamenti, record delle mappe), le registrazioni dei tuoi acquisti (ID delle transazioni dei pacchetti d’oro, conservati per evitare
+di accreditare due volte lo stesso acquisto) e le tue opzioni (lingua, volume, scelte sugli annunci) sono salvati
+<strong>solo sul tuo dispositivo</strong>. Non abbiamo alcun server che riceva questi dati.</p>
+
+<h3>2. Pubblicità</h3>
+<p>Il Gioco è gratuito e mostra annunci video con ricompensa <strong>facoltativi</strong>, solo quando scegli di guardarne uno (per esempio
+per rinascere, raddoppiare l’oro di una partita o ottenere un’arma). Gli annunci sono forniti da terze parti: <strong>Unity LevelPlay</strong>
+(mediazione pubblicitaria) e <strong>Unity Ads</strong>, gestiti da Unity Technologies e dalle sue affiliate, ed eventualmente altre reti
+pubblicitarie collegate tramite LevelPlay. Questi fornitori possono raccogliere automaticamente informazioni dal tuo dispositivo, quali:</p>
+<ul>
+  <li>l’identificatore pubblicitario (ID pubblicità di Android) e altri identificatori del dispositivo;</li>
+  <li>informazioni sul dispositivo e sull’app (modello, sistema operativo, lingua, versione dell’app);</li>
+  <li>indirizzo IP e posizione approssimativa da esso ricavata;</li>
+  <li>informazioni sugli annunci che vedi e con cui interagisci.</li>
+</ul>
+<p>Queste informazioni sono usate per mostrare e misurare gli annunci, limitare la frequenza con cui vedi lo stesso annuncio, prevenire le frodi e,
+<strong>solo con il tuo consenso</strong>, mostrare annunci personalizzati. Il loro trattamento è regolato dalle rispettive informative, tra cui
+l’<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Informativa sulla privacy di Unity per giocatori e utenti di app</a>
+e l’<a href="https://unity.com/legal/privacy-policy">Informativa sulla privacy di Unity</a>.</p>
+
+<h3>3. Acquisti in-app</h3>
+<p>Puoi acquistare pacchetti d’oro con denaro reale. Gli acquisti sono gestiti interamente da <strong>Google Play</strong>: non vediamo né
+conserviamo mai i tuoi dati di pagamento. Google condivide con il Gioco solo ciò che serve per consegnare l’acquisto (il prodotto e una
+ricevuta della transazione, che il Gioco verifica sul tuo dispositivo). Il trattamento dei tuoi dati da parte di Google è descritto nelle
+<a href="https://policies.google.com/privacy">Norme sulla privacy di Google</a>. I rimborsi seguono le norme di Google Play.</p>
+
+<h3>4. Le tue scelte e il consenso</h3>
+<ul>
+  <li>Al primo avvio il Gioco ti chiede se consenti gli annunci personalizzati. Gli annunci vengono inizializzati solo dopo la tua risposta. Se rifiuti, potranno comunque essere mostrati annunci quando scegli di guardarne uno, ma non saranno personalizzati.</li>
+  <li>Puoi cambiare questa scelta in qualsiasi momento nel Gioco: <em>Opzioni &gt; Annunci personalizzati</em>.</li>
+  <li>Puoi anche reimpostare o eliminare il tuo ID pubblicità, o disattivare la personalizzazione degli annunci, nelle impostazioni del dispositivo (Android: <em>Impostazioni &gt; Privacy &gt; Annunci</em>).</li>
+</ul>
+
+<h3>5. Minori</h3>
+<p>Il Gioco non è rivolto ai minori di 13 anni (o dell’età minima prevista nel tuo Paese) e non raccogliamo consapevolmente
+dati personali che li riguardano. Se ritieni che un minore abbia fornito informazioni, contattaci e ti aiuteremo a rimuoverle.</p>
+
+<h3>6. I tuoi diritti</h3>
+<p>A seconda di dove vivi (per esempio ai sensi del GDPR o della LGPD brasiliana), potresti avere il diritto di accedere ai tuoi dati personali, correggerli,
+cancellarli o opporti al loro trattamento. Poiché non conserviamo i tuoi dati personali, la maggior parte delle richieste può
+essere gestita dai fornitori indicati sopra (Unity, Google) o reimpostando il tuo ID pubblicità; saremo lieti di aiutarti con qualsiasi richiesta
+al contatto indicato sotto.</p>
+
+<h3 id="delete-it">Cancella i tuoi dati</h3>
+<ol>
+  <li>Dati di gioco (progressi, opzioni): apri <em>Opzioni &gt; Cancella tutto</em> in Stick Survivors, oppure disinstalla l’app (o cancella i suoi dati di archiviazione nelle impostazioni di Android). La cancellazione è immediata; non ne conserviamo copia. Viene cancellato anche l’oro acquistato con denaro reale, che non può essere ripristinato.</li>
+  <li>Dati pubblicitari: reimposta o elimina il tuo ID pubblicità nelle impostazioni del dispositivo e disattiva <em>Annunci personalizzati</em> nelle opzioni del Gioco.</li>
+  <li>Per chiedere a Unity (LevelPlay / Unity Ads) di cancellare i dati collegati al tuo dispositivo, scrivi a <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a> con oggetto "Stick Survivors data deletion"; inoltriamo la richiesta e rispondiamo entro 30 giorni. Puoi anche contattare direttamente Unity tramite la sua informativa sulla privacy.</li>
+  <li>La cronologia degli acquisti conservata da Google si gestisce nel tuo account Google (<a href="https://myaccount.google.com/">myaccount.google.com</a>).</li>
+</ol>
+
+<h3>7. Sicurezza e conservazione</h3>
+<p>I dati di gioco restano sul tuo dispositivo finché non li cancelli o non disinstalli il Gioco. I dati raccolti dai fornitori di annunci e da Google
+sono conservati secondo le rispettive norme.</p>
+
+<h3>8. Modifiche</h3>
+<p>Possiamo aggiornare questa informativa. La nuova versione sarà pubblicata su questa pagina con una nuova data di entrata in vigore.</p>
+
+<h3>9. Contatti</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="fr" lang="fr">
+<h2>Politique de confidentialité (Français)</h2>
+<p>Cette politique explique comment le jeu Android <strong>Stick Survivors</strong> (le « Jeu »), publié par
+<strong>julioschuambach</strong> (« nous »), traite les informations. En jouant au Jeu, tu acceptes cette politique.</p>
+
+<h3>1. Informations enregistrées par le Jeu lui-même</h3>
+<p>Le Jeu ne nécessite pas de compte et ne nous envoie pas tes informations personnelles. Ta progression
+(or, héros, armes, améliorations, records par carte), l'historique de tes achats (identifiants de transaction des packs d'or, conservés pour éviter
+de créditer deux fois le même achat) et tes réglages (langue, volume, choix publicitaires) sont enregistrés
+<strong>uniquement sur ton appareil</strong>. Nous n'avons aucun serveur qui reçoit ces données.</p>
+
+<h3>2. Publicité</h3>
+<p>Le Jeu est gratuit et propose des vidéos publicitaires <strong>facultatives</strong> avec récompense, uniquement quand tu choisis d'en regarder une (par exemple
+pour revivre, doubler l'or d'une partie ou obtenir une arme). Les publicités sont fournies par des tiers : <strong>Unity LevelPlay</strong>
+(médiation publicitaire) et <strong>Unity Ads</strong>, exploités par Unity Technologies et ses sociétés affiliées, et éventuellement d'autres
+réseaux publicitaires connectés via LevelPlay. Ces fournisseurs peuvent collecter automatiquement des informations depuis ton appareil, telles que :</p>
+<ul>
+  <li>l'identifiant publicitaire (Android Advertising ID) et d'autres identifiants de l'appareil ;</li>
+  <li>des informations sur l'appareil et l'application (modèle, système d'exploitation, langue, version de l'application) ;</li>
+  <li>l'adresse IP et la position approximative qui en est déduite ;</li>
+  <li>des informations sur les publicités que tu vois et avec lesquelles tu interagis.</li>
+</ul>
+<p>Ces informations servent à diffuser et mesurer les publicités, à limiter la fréquence d'affichage d'une même publicité, à prévenir la fraude et,
+<strong>uniquement si tu y consens</strong>, à afficher des publicités personnalisées. Leur traitement est régi par les propres politiques de ces fournisseurs, notamment la
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity pour les joueurs et utilisateurs d'applications</a>
+et la <a href="https://unity.com/legal/privacy-policy">politique de confidentialité de Unity</a>.</p>
+
+<h3>3. Achats intégrés</h3>
+<p>Tu peux acheter des packs d'or avec de l'argent réel. Les achats sont entièrement traités par <strong>Google Play</strong> : nous ne voyons et
+n'enregistrons jamais tes données de paiement. Google ne partage avec le Jeu que ce qui est nécessaire pour livrer l'achat (le produit et un
+reçu de transaction, que le Jeu vérifie sur ton appareil). Le traitement de tes données par Google est décrit dans les
+<a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>. Les remboursements suivent les règles de Google Play.</p>
+
+<h3>4. Tes choix et ton consentement</h3>
+<ul>
+  <li>Au premier lancement, le Jeu te demande si tu autorises les publicités personnalisées. Les publicités ne sont initialisées qu'après ta réponse. Si tu refuses, des publicités peuvent toujours s'afficher quand tu choisis d'en regarder une, mais elles ne seront pas personnalisées.</li>
+  <li>Tu peux modifier ce choix à tout moment dans le Jeu : <em>Options &gt; Pubs personnalisées</em>.</li>
+  <li>Tu peux aussi réinitialiser ou supprimer ton identifiant publicitaire, ou désactiver la personnalisation des annonces, dans les paramètres de ton appareil (Android : <em>Paramètres &gt; Confidentialité &gt; Annonces</em>).</li>
+</ul>
+
+<h3>5. Enfants</h3>
+<p>Le Jeu ne s'adresse pas aux enfants de moins de 13 ans (ou n'ayant pas l'âge minimum requis dans ton pays), et nous ne collectons pas sciemment
+d'informations personnelles les concernant. Si tu penses qu'un enfant a fourni des informations, contacte-nous et nous aiderons à les supprimer.</p>
+
+<h3>6. Tes droits</h3>
+<p>Selon ton lieu de résidence (par exemple au titre du RGPD ou de la LGPD brésilienne), tu peux avoir le droit d'accéder à tes données personnelles, de les corriger,
+de les supprimer ou de t'opposer à leur traitement. Comme nous n'enregistrons pas tes données personnelles, la plupart des demandes peuvent
+être traitées par les fournisseurs ci-dessus (Unity, Google) ou en réinitialisant ton identifiant publicitaire ; nous t'aiderons volontiers pour toute demande
+envoyée au contact ci-dessous.</p>
+
+<h3 id="delete-fr">Supprimer tes données</h3>
+<ol>
+  <li>Données du jeu (progression, réglages) : ouvre <em>Options &gt; Tout effacer</em> dans Stick Survivors, ou désinstalle l'application (ou efface son stockage dans les paramètres Android). Elles sont effacées immédiatement ; nous n'en gardons aucune copie. L'or acheté avec de l'argent réel est également effacé et ne peut pas être restauré.</li>
+  <li>Données publicitaires : réinitialise ou supprime ton identifiant publicitaire dans les paramètres de ton appareil, et désactive <em>Pubs personnalisées</em> dans les options du Jeu.</li>
+  <li>Pour demander à Unity (LevelPlay / Unity Ads) de supprimer les données liées à ton appareil, écris à <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a> avec l'objet « Stick Survivors data deletion » ; nous transmettons la demande et répondons sous 30 jours. Tu peux aussi contacter Unity directement via sa politique de confidentialité.</li>
+  <li>L'historique d'achats conservé par Google se gère dans ton compte Google (<a href="https://myaccount.google.com/">myaccount.google.com</a>).</li>
+</ol>
+
+<h3>7. Sécurité et conservation</h3>
+<p>Les données du jeu restent sur ton appareil jusqu'à ce que tu les effaces ou que tu désinstalles le Jeu. Les données collectées par les fournisseurs de publicité et par Google
+sont conservées selon leurs propres politiques.</p>
+
+<h3>8. Modifications</h3>
+<p>Nous pouvons mettre à jour cette politique. La nouvelle version sera publiée sur cette page avec une nouvelle date d'entrée en vigueur.</p>
+
+<h3>9. Contact</h3>
+<p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
+</section>
+
+<section id="ko" lang="ko">
+<h2>개인정보처리방침 (한국어)</h2>
+<p>본 방침은 <strong>julioschuambach</strong>(이하 "당사")가 제공하는 Android 게임 <strong>Stick Survivors</strong>(이하 "게임")가
+정보를 처리하는 방법을 설명합니다. 게임을 플레이하면 본 방침에 동의하는 것으로 간주됩니다.</p>
+
+<h3>1. 게임이 자체적으로 저장하는 정보</h3>
+<p>게임은 계정을 요구하지 않으며 사용자의 개인정보를 당사에 전송하지 않습니다. 진행 상황(골드, 영웅, 무기, 강화, 맵 기록),
+구매 기록(같은 구매가 두 번 지급되지 않도록 보관하는 골드 팩의 거래 ID), 설정(언어, 음량, 광고 선택)은
+<strong>사용자의 기기에만</strong> 저장됩니다. 당사는 이 데이터를 받는 서버를 운영하지 않습니다.</p>
+
+<h3>2. 광고</h3>
+<p>게임은 무료이며, 사용자가 보기로 선택했을 때만 <strong>선택형</strong> 보상 동영상 광고를 표시합니다(예: 부활,
+한 판에서 얻은 골드 2배 받기, 무기 획득). 광고는 제3자가 제공합니다. Unity Technologies 및 그 계열사가 운영하는
+<strong>Unity LevelPlay</strong>(광고 미디에이션)와 <strong>Unity Ads</strong>, 그리고 LevelPlay를 통해 연결된 다른 광고 네트워크가
+포함될 수 있습니다. 이러한 제공업체는 사용자의 기기에서 다음과 같은 정보를 자동으로 수집할 수 있습니다.</p>
+<ul>
+  <li>광고 식별자(Android 광고 ID) 및 기타 기기 식별자</li>
+  <li>기기 및 앱 정보(모델, 운영체제, 언어, 앱 버전)</li>
+  <li>IP 주소 및 이를 통해 추정한 대략적인 위치</li>
+  <li>사용자가 보고 상호작용한 광고에 관한 정보</li>
+</ul>
+<p>이 정보는 광고 게재 및 측정, 같은 광고의 노출 빈도 제한, 부정행위 방지에 사용되며,
+<strong>사용자가 동의한 경우에만</strong> 맞춤 광고 표시에 사용됩니다. 해당 업체의 정보 처리에는
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 게임 플레이어 및 앱 사용자 개인정보처리방침</a>과
+<a href="https://unity.com/legal/privacy-policy">Unity 개인정보처리방침</a>을 비롯한 각 업체의 자체 방침이 적용됩니다.</p>
+
+<h3>3. 인앱 구매</h3>
+<p>실제 돈으로 골드 팩을 구매할 수 있습니다. 구매는 전적으로 <strong>Google Play</strong>에서 처리되며, 당사는 결제 정보를 보거나
+저장하지 않습니다. Google은 구매 상품을 지급하는 데 필요한 정보(상품 및 거래 영수증, 영수증은 게임이 사용자의 기기에서 확인함)만
+게임에 공유합니다. Google의 데이터 처리 방식은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에
+설명되어 있습니다. 환불에는 Google Play 정책이 적용됩니다.</p>
+
+<h3>4. 사용자의 선택 및 동의</h3>
+<ul>
+  <li>처음 실행할 때 게임은 맞춤 광고를 허용할지 묻습니다. 광고는 사용자가 답변한 후에만 초기화됩니다. 거부하더라도 사용자가 광고를 보기로 선택하면 광고가 표시될 수 있지만, 맞춤설정되지는 않습니다.</li>
+  <li>이 선택은 게임의 <em>설정 &gt; 맞춤 광고</em>에서 언제든지 변경할 수 있습니다.</li>
+  <li>기기 설정(Android: <em>설정 &gt; 개인 정보 보호 &gt; 광고</em>)에서 광고 ID를 재설정 또는 삭제하거나 광고 맞춤설정을 해제할 수도 있습니다.</li>
+</ul>
+
+<h3>5. 아동</h3>
+<p>게임은 만 13세 미만(또는 거주 국가의 최소 연령 미만) 아동을 대상으로 하지 않으며, 당사는 아동의 개인정보를 고의로
+수집하지 않습니다. 아동이 정보를 제공했다고 생각되면 당사에 연락해 주세요. 해당 정보를 삭제할 수 있도록 도와드리겠습니다.</p>
+
+<h3>6. 사용자의 권리</h3>
+<p>거주 지역에 따라(예: GDPR 또는 브라질 LGPD가 적용되는 경우) 사용자는 자신의 개인정보를 열람, 정정, 삭제하거나 그 처리에
+반대할 권리가 있을 수 있습니다. 당사는 사용자의 개인정보를 저장하지 않으므로, 대부분의 요청은 위 제공업체(Unity, Google)를 통하거나
+광고 ID를 재설정하여 처리할 수 있습니다. 아래 연락처로 문의하시면 어떤 요청이든 기꺼이 도와드리겠습니다.</p>
+
+<h3 id="delete-ko">데이터 삭제</h3>
+<ol>
+  <li>게임 데이터(진행 상황, 설정): Stick Survivors에서 <em>설정 &gt; 모두 삭제</em>를 열거나 앱을 제거하세요(또는 Android 설정에서 앱의 저장공간을 지우세요). 데이터는 즉시 삭제되며 당사는 사본을 보관하지 않습니다. 실제 돈으로 구매한 골드도 함께 삭제되며 복구할 수 없습니다.</li>
+  <li>광고 데이터: 기기 설정에서 광고 ID를 재설정하거나 삭제하고, 게임 설정에서 <em>맞춤 광고</em>를 끄세요.</li>
+  <li>사용자의 기기와 연결된 데이터의 삭제를 Unity(LevelPlay / Unity Ads)에 요청하려면 "Stick Survivors 데이터 삭제"라는 제목으로 <a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a>에 이메일을 보내 주세요. 당사가 요청을 전달하고 30일 이내에 답변해 드립니다. Unity 개인정보처리방침을 통해 Unity에 직접 문의할 수도 있습니다.</li>
+  <li>Google이 보관하는 구매 내역은 사용자의 Google 계정(<a href="https://myaccount.google.com/">myaccount.google.com</a>)에서 관리할 수 있습니다.</li>
+</ol>
+
+<h3>7. 보안 및 보관</h3>
+<p>게임 데이터는 사용자가 삭제하거나 게임을 제거할 때까지 기기에 보관됩니다. 광고 제공업체와 Google이 수집한 데이터는
+각 업체의 방침에 따라 보관됩니다.</p>
+
+<h3>8. 변경</h3>
+<p>당사는 본 방침을 업데이트할 수 있습니다. 새 버전은 새로운 시행일과 함께 이 페이지에 게시됩니다.</p>
+
+<h3>9. 문의</h3>
 <p><a href="mailto:julioschuambach.dev@gmail.com">julioschuambach.dev@gmail.com</a></p>
 </section>
 </main>
